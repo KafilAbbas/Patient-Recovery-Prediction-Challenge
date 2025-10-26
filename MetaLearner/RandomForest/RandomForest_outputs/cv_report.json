@@ -1,0 +1,42 @@
+{
+  "rmse": 2.0638820620483185,
+  "best_params": {
+    "n_estimators": 184,
+    "max_depth": 7,
+    "min_samples_split": 2,
+    "min_samples_leaf": 9,
+    "max_features": "log2"
+  },
+  "total_trials": 100,
+  "base_models_count": 7,
+  "weights": [
+    {
+      "model": "XGBoost",
+      "importance": 0.21781829822801593
+    },
+    {
+      "model": "LinearRegression",
+      "importance": 0.20464994695038452
+    },
+    {
+      "model": "LassoRegression",
+      "importance": 0.1782591158023982
+    },
+    {
+      "model": "GradientBoosting",
+      "importance": 0.17392674753800935
+    },
+    {
+      "model": "RidgeRegression",
+      "importance": 0.1410775660704685
+    },
+    {
+      "model": "RandomForest",
+      "importance": 0.08112127671216449
+    },
+    {
+      "model": "KNN",
+      "importance": 0.0031470486985589853
+    }
+  ]
+}

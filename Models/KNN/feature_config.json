@@ -1,0 +1,144 @@
+{
+  "feature_count": 23,
+  "features": [
+    {
+      "id": 1,
+      "expression": "Initial Health Score",
+      "preprocessing": "minmax",
+      "correlation": 0.914718
+    },
+    {
+      "id": 2,
+      "expression": "abs(Initial Health Score - Therapy Hours)",
+      "preprocessing": "minmax",
+      "correlation": 0.84763
+    },
+    {
+      "id": 3,
+      "expression": "Initial Health Score * log(Average Sleep Hours + 1)",
+      "preprocessing": "minmax",
+      "correlation": 0.840624
+    },
+    {
+      "id": 4,
+      "expression": "Initial Health Score * sqrt(Average Sleep Hours)",
+      "preprocessing": "minmax",
+      "correlation": 0.820803
+    },
+    {
+      "id": 5,
+      "expression": "exp(-abs(Initial Health Score - Average Sleep Hours) / 10)",
+      "preprocessing": "minmax",
+      "correlation": 0.727835
+    },
+    {
+      "id": 6,
+      "expression": "(Initial Health Score * exp(-Average Sleep Hours / 10))",
+      "preprocessing": "minmax",
+      "correlation": 0.724367
+    },
+    {
+      "id": 7,
+      "expression": "Initial Health Score * Therapy Hours",
+      "preprocessing": "none",
+      "correlation": 0.720091
+    },
+    {
+      "id": 8,
+      "expression": "sqrt(Initial Health Score * Therapy Hours)",
+      "preprocessing": "minmax",
+      "correlation": 0.700044
+    },
+    {
+      "id": 9,
+      "expression": "sqrt(Initial Health Score * Average Sleep Hours)",
+      "preprocessing": "minmax",
+      "correlation": 0.659705
+    },
+    {
+      "id": 10,
+      "expression": "safe_div((Initial Health Score * Therapy Hours), (Average Sleep Hours + 2))",
+      "preprocessing": "minmax",
+      "correlation": 0.654066
+    },
+    {
+      "id": 11,
+      "expression": "safe_div((Initial Health Score - Therapy Hours), (Average Sleep Hours + 2))",
+      "preprocessing": "minmax",
+      "correlation": 0.636011
+    },
+    {
+      "id": 12,
+      "expression": "safe_div((Initial Health Score + Therapy Hours), (Average Sleep Hours + 1))",
+      "preprocessing": "none",
+      "correlation": 0.631408
+    },
+    {
+      "id": 13,
+      "expression": "(Initial Health Score * Therapy Hours) / (Lifestyle Activities + 1)",
+      "preprocessing": "minmax",
+      "correlation": 0.593163
+    },
+    {
+      "id": 14,
+      "expression": "Initial Health Score / (Lifestyle Activities + 1)",
+      "preprocessing": "minmax",
+      "correlation": 0.523257
+    },
+    {
+      "id": 15,
+      "expression": "safe_div(Initial Health Score, (Average Sleep Hours + Follow-Up Sessions + 1))",
+      "preprocessing": "minmax",
+      "correlation": 0.50028
+    },
+    {
+      "id": 16,
+      "expression": "(Initial Health Score * Average Sleep Hours) / (Lifestyle Activities + 1)",
+      "preprocessing": "minmax",
+      "correlation": 0.455588
+    },
+    {
+      "id": 17,
+      "expression": "safe_div((Therapy Hours * log(Initial Health Score + 1)), (Average Sleep Hours + 1))",
+      "preprocessing": "minmax",
+      "correlation": 0.411578
+    },
+    {
+      "id": 18,
+      "expression": "safe_div((Therapy Hours - Average Sleep Hours), (Initial Health Score + 1))",
+      "preprocessing": "minmax",
+      "correlation": 0.394222
+    },
+    {
+      "id": 19,
+      "expression": "Therapy Hours",
+      "preprocessing": "minmax",
+      "correlation": 0.376255
+    },
+    {
+      "id": 20,
+      "expression": "log(1 + Therapy Hours * Average Sleep Hours)",
+      "preprocessing": "minmax",
+      "correlation": 0.348744
+    },
+    {
+      "id": 21,
+      "expression": "exp(-Therapy Hours / (Average Sleep Hours + 1))",
+      "preprocessing": "minmax",
+      "correlation": 0.332295
+    },
+    {
+      "id": 22,
+      "expression": "Therapy Hours / (Average Sleep Hours + 1)",
+      "preprocessing": "minmax",
+      "correlation": 0.319612
+    },
+    {
+      "id": 23,
+      "expression": "sqrt(Initial Health Score * Follow-Up Sessions)",
+      "preprocessing": "minmax",
+      "correlation": 0.290816
+    }
+  ],
+  "sorted_by_correlation": true
+}

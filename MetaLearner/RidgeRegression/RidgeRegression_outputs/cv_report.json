@@ -1,0 +1,39 @@
+{
+  "rmse": 2.0464353333325738,
+  "best_params": {
+    "alpha": 7.098658154473956
+  },
+  "total_trials": 1002,
+  "base_models_count": 7,
+  "weights": [
+    {
+      "model": "LassoRegression",
+      "weight": 1.1669163959852638
+    },
+    {
+      "model": "XGBoost",
+      "weight": -0.05752938456113301
+    },
+    {
+      "model": "KNN",
+      "weight": -0.030504302445212596
+    },
+    {
+      "model": "GradientBoosting",
+      "weight": -0.023493156310349893
+    },
+    {
+      "model": "LinearRegression",
+      "weight": -0.022723161854745266
+    },
+    {
+      "model": "RidgeRegression",
+      "weight": -0.02272316164177847
+    },
+    {
+      "model": "RandomForest",
+      "weight": -0.010561756587879681
+    }
+  ],
+  "intercept": 0.03171673700209965
+}

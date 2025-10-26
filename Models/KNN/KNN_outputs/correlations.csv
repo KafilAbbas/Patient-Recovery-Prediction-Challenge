@@ -1,0 +1,24 @@
+feature,correlation,abs_correlation,expression
+initial_health_score,0.9147181771250297,0.9147181771250297,Initial Health Score
+abs_initial_health_score_therapy_hours,0.8476297773002963,0.8476297773002963,abs(Initial Health Score - Therapy Hours)
+initial_health_score_log_average_sleep_hours_1,0.8406241991093354,0.8406241991093354,Initial Health Score * log(Average Sleep Hours + 1)
+initial_health_score_sqrt_average_sleep_hours,0.8208034419614711,0.8208034419614711,Initial Health Score * sqrt(Average Sleep Hours)
+initial_health_score_exp_average_sleep_hours_10,0.7243669053663678,0.7243669053663678,(Initial Health Score * exp(-Average Sleep Hours / 10))
+initial_health_score_therapy_hours,0.7200911512843312,0.7200911512843312,Initial Health Score * Therapy Hours
+sqrt_initial_health_score_therapy_hours,0.7000440939916902,0.7000440939916902,sqrt(Initial Health Score * Therapy Hours)
+sqrt_initial_health_score_average_sleep_hours,0.6597049186224896,0.6597049186224896,sqrt(Initial Health Score * Average Sleep Hours)
+safe_div_initial_health_score_therapy_hours__average_sleep_hours_2,0.6540660225019366,0.6540660225019366,"safe_div((Initial Health Score * Therapy Hours), (Average Sleep Hours + 2))"
+safe_div_initial_health_score_therapy_hours__average_sleep_hours_2_1,0.6360113375918232,0.6360113375918232,"safe_div((Initial Health Score - Therapy Hours), (Average Sleep Hours + 2))"
+safe_div_initial_health_score_therapy_hours__average_sleep_hours_1,0.6314081544215013,0.6314081544215013,"safe_div((Initial Health Score + Therapy Hours), (Average Sleep Hours + 1))"
+initial_health_score_therapy_hours_lifestyle_activities_1,0.593163081696812,0.593163081696812,(Initial Health Score * Therapy Hours) / (Lifestyle Activities + 1)
+initial_health_score_lifestyle_activities_1,0.5232568455594051,0.5232568455594051,Initial Health Score / (Lifestyle Activities + 1)
+safe_div_initial_health_score_average_sleep_hours_follow_up_sessions_1,0.500279885662205,0.500279885662205,"safe_div(Initial Health Score, (Average Sleep Hours + Follow-Up Sessions + 1))"
+initial_health_score_average_sleep_hours_lifestyle_activities_1,0.45558780881478717,0.45558780881478717,(Initial Health Score * Average Sleep Hours) / (Lifestyle Activities + 1)
+safe_div_therapy_hours_log_initial_health_score_1__average_sleep_hours_1,0.41157766977503896,0.41157766977503896,"safe_div((Therapy Hours * log(Initial Health Score + 1)), (Average Sleep Hours + 1))"
+safe_div_therapy_hours_average_sleep_hours__initial_health_score_1,0.39422233351335667,0.39422233351335667,"safe_div((Therapy Hours - Average Sleep Hours), (Initial Health Score + 1))"
+therapy_hours,0.37625531544239466,0.37625531544239466,Therapy Hours
+log_1_therapy_hours_average_sleep_hours,0.3487442835349144,0.3487442835349144,log(1 + Therapy Hours * Average Sleep Hours)
+therapy_hours_average_sleep_hours_1,0.31961238505830686,0.31961238505830686,Therapy Hours / (Average Sleep Hours + 1)
+sqrt_initial_health_score_follow_up_sessions,0.29081618278506255,0.29081618278506255,sqrt(Initial Health Score * Follow-Up Sessions)
+exp_therapy_hours_average_sleep_hours_1,-0.33229521869123685,0.33229521869123685,exp(-Therapy Hours / (Average Sleep Hours + 1))
+exp_abs_initial_health_score_average_sleep_hours_10,-0.7278348735326668,0.7278348735326668,exp(-abs(Initial Health Score - Average Sleep Hours) / 10)

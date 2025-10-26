@@ -1,0 +1,122 @@
+{
+  "Id": {
+    "Id": 1.0,
+    "Therapy Hours": 0.01578026942073487,
+    "Initial Health Score": 0.0016171720618204705,
+    "Average Sleep Hours": 0.004971736514016251,
+    "Follow-Up Sessions": 0.0016008528681731133,
+    "Recovery Index": 0.008825220877322388,
+    "initial_health_score": 0.0016171720618206686,
+    "therapy_hours": 0.015780269420734863,
+    "follow_up_sessions": 0.0016008528681730938,
+    "average_sleep_hours": 0.004971736514016129
+  },
+  "Therapy Hours": {
+    "Id": 0.01578026942073487,
+    "Therapy Hours": 1.0,
+    "Initial Health Score": -0.01086092934526132,
+    "Average Sleep Hours": 0.007221155265212888,
+    "Follow-Up Sessions": 0.014188047061295138,
+    "Recovery Index": 0.3762553154423949,
+    "initial_health_score": -0.010860929345261273,
+    "therapy_hours": 0.9999999999999998,
+    "follow_up_sessions": 0.014188047061295048,
+    "average_sleep_hours": 0.007221155265212868
+  },
+  "Initial Health Score": {
+    "Id": 0.0016171720618204705,
+    "Therapy Hours": -0.01086092934526132,
+    "Initial Health Score": 1.0,
+    "Average Sleep Hours": -0.0002453909678890151,
+    "Follow-Up Sessions": 0.010706984555218003,
+    "Recovery Index": 0.9147181771250288,
+    "initial_health_score": 0.9999999999999983,
+    "therapy_hours": -0.010860929345261342,
+    "follow_up_sessions": 0.010706984555218006,
+    "average_sleep_hours": -0.00024539096788909776
+  },
+  "Average Sleep Hours": {
+    "Id": 0.004971736514016251,
+    "Therapy Hours": 0.007221155265212888,
+    "Initial Health Score": -0.0002453909678890151,
+    "Average Sleep Hours": 1.0,
+    "Follow-Up Sessions": 0.0003268420104933396,
+    "Recovery Index": 0.04443460191228399,
+    "initial_health_score": -0.0002453909678889609,
+    "therapy_hours": 0.007221155265212899,
+    "follow_up_sessions": 0.00032684201049340864,
+    "average_sleep_hours": 0.9999999999999988
+  },
+  "Follow-Up Sessions": {
+    "Id": 0.0016008528681731133,
+    "Therapy Hours": 0.014188047061295138,
+    "Initial Health Score": 0.010706984555218003,
+    "Average Sleep Hours": 0.0003268420104933396,
+    "Follow-Up Sessions": 1.0,
+    "Recovery Index": 0.043887625147860015,
+    "initial_health_score": 0.01070698455521794,
+    "therapy_hours": 0.014188047061295091,
+    "follow_up_sessions": 1.0000000000000042,
+    "average_sleep_hours": 0.00032684201049343705
+  },
+  "Recovery Index": {
+    "Id": 0.008825220877322388,
+    "Therapy Hours": 0.3762553154423949,
+    "Initial Health Score": 0.9147181771250288,
+    "Average Sleep Hours": 0.04443460191228399,
+    "Follow-Up Sessions": 0.043887625147860015,
+    "Recovery Index": 1.0,
+    "initial_health_score": 0.9147181771250287,
+    "therapy_hours": 0.376255315442395,
+    "follow_up_sessions": 0.04388762514786,
+    "average_sleep_hours": 0.04443460191228358
+  },
+  "initial_health_score": {
+    "Id": 0.0016171720618206686,
+    "Therapy Hours": -0.010860929345261273,
+    "Initial Health Score": 0.9999999999999983,
+    "Average Sleep Hours": -0.0002453909678889609,
+    "Follow-Up Sessions": 0.01070698455521794,
+    "Recovery Index": 0.9147181771250287,
+    "initial_health_score": 1.0,
+    "therapy_hours": -0.010860929345261299,
+    "follow_up_sessions": 0.010706984555217947,
+    "average_sleep_hours": -0.00024539096788906583
+  },
+  "therapy_hours": {
+    "Id": 0.015780269420734863,
+    "Therapy Hours": 0.9999999999999998,
+    "Initial Health Score": -0.010860929345261342,
+    "Average Sleep Hours": 0.007221155265212899,
+    "Follow-Up Sessions": 0.014188047061295091,
+    "Recovery Index": 0.376255315442395,
+    "initial_health_score": -0.010860929345261299,
+    "therapy_hours": 1.0,
+    "follow_up_sessions": 0.014188047061295042,
+    "average_sleep_hours": 0.007221155265212894
+  },
+  "follow_up_sessions": {
+    "Id": 0.0016008528681730938,
+    "Therapy Hours": 0.014188047061295048,
+    "Initial Health Score": 0.010706984555218006,
+    "Average Sleep Hours": 0.00032684201049340864,
+    "Follow-Up Sessions": 1.0000000000000042,
+    "Recovery Index": 0.04388762514786,
+    "initial_health_score": 0.010706984555217947,
+    "therapy_hours": 0.014188047061295042,
+    "follow_up_sessions": 1.0,
+    "average_sleep_hours": 0.00032684201049346134
+  },
+  "average_sleep_hours": {
+    "Id": 0.004971736514016129,
+    "Therapy Hours": 0.007221155265212868,
+    "Initial Health Score": -0.00024539096788909776,
+    "Average Sleep Hours": 0.9999999999999988,
+    "Follow-Up Sessions": 0.00032684201049343705,
+    "Recovery Index": 0.04443460191228358,
+    "initial_health_score": -0.00024539096788906583,
+    "therapy_hours": 0.007221155265212894,
+    "follow_up_sessions": 0.00032684201049346134,
+    "average_sleep_hours": 1.0
+  }
+}

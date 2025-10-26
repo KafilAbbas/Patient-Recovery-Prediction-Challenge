@@ -1,0 +1,140 @@
+[
+  {
+    "feature": "initial_health_score",
+    "correlation": 0.9147181771250297,
+    "abs_correlation": 0.9147181771250297,
+    "expression": "Initial Health Score"
+  },
+  {
+    "feature": "abs_initial_health_score_therapy_hours",
+    "correlation": 0.8476297773002963,
+    "abs_correlation": 0.8476297773002963,
+    "expression": "abs(Initial Health Score - Therapy Hours)"
+  },
+  {
+    "feature": "initial_health_score_log_average_sleep_hours_1",
+    "correlation": 0.8406241991093354,
+    "abs_correlation": 0.8406241991093354,
+    "expression": "Initial Health Score * log(Average Sleep Hours + 1)"
+  },
+  {
+    "feature": "initial_health_score_sqrt_average_sleep_hours",
+    "correlation": 0.8208034419614711,
+    "abs_correlation": 0.8208034419614711,
+    "expression": "Initial Health Score * sqrt(Average Sleep Hours)"
+  },
+  {
+    "feature": "initial_health_score_exp_average_sleep_hours_10",
+    "correlation": 0.7243669053663678,
+    "abs_correlation": 0.7243669053663678,
+    "expression": "(Initial Health Score * exp(-Average Sleep Hours / 10))"
+  },
+  {
+    "feature": "initial_health_score_therapy_hours",
+    "correlation": 0.7200911512843312,
+    "abs_correlation": 0.7200911512843312,
+    "expression": "Initial Health Score * Therapy Hours"
+  },
+  {
+    "feature": "sqrt_initial_health_score_therapy_hours",
+    "correlation": 0.7000440939916902,
+    "abs_correlation": 0.7000440939916902,
+    "expression": "sqrt(Initial Health Score * Therapy Hours)"
+  },
+  {
+    "feature": "sqrt_initial_health_score_average_sleep_hours",
+    "correlation": 0.6597049186224896,
+    "abs_correlation": 0.6597049186224896,
+    "expression": "sqrt(Initial Health Score * Average Sleep Hours)"
+  },
+  {
+    "feature": "safe_div_initial_health_score_therapy_hours__average_sleep_hours_2",
+    "correlation": 0.6540660225019366,
+    "abs_correlation": 0.6540660225019366,
+    "expression": "safe_div((Initial Health Score * Therapy Hours), (Average Sleep Hours + 2))"
+  },
+  {
+    "feature": "safe_div_initial_health_score_therapy_hours__average_sleep_hours_2_1",
+    "correlation": 0.6360113375918232,
+    "abs_correlation": 0.6360113375918232,
+    "expression": "safe_div((Initial Health Score - Therapy Hours), (Average Sleep Hours + 2))"
+  },
+  {
+    "feature": "safe_div_initial_health_score_therapy_hours__average_sleep_hours_1",
+    "correlation": 0.6314081544215013,
+    "abs_correlation": 0.6314081544215013,
+    "expression": "safe_div((Initial Health Score + Therapy Hours), (Average Sleep Hours + 1))"
+  },
+  {
+    "feature": "initial_health_score_therapy_hours_lifestyle_activities_1",
+    "correlation": 0.593163081696812,
+    "abs_correlation": 0.593163081696812,
+    "expression": "(Initial Health Score * Therapy Hours) / (Lifestyle Activities + 1)"
+  },
+  {
+    "feature": "initial_health_score_lifestyle_activities_1",
+    "correlation": 0.5232568455594051,
+    "abs_correlation": 0.5232568455594051,
+    "expression": "Initial Health Score / (Lifestyle Activities + 1)"
+  },
+  {
+    "feature": "safe_div_initial_health_score_average_sleep_hours_follow_up_sessions_1",
+    "correlation": 0.500279885662205,
+    "abs_correlation": 0.500279885662205,
+    "expression": "safe_div(Initial Health Score, (Average Sleep Hours + Follow-Up Sessions + 1))"
+  },
+  {
+    "feature": "initial_health_score_average_sleep_hours_lifestyle_activities_1",
+    "correlation": 0.45558780881478717,
+    "abs_correlation": 0.45558780881478717,
+    "expression": "(Initial Health Score * Average Sleep Hours) / (Lifestyle Activities + 1)"
+  },
+  {
+    "feature": "safe_div_therapy_hours_log_initial_health_score_1__average_sleep_hours_1",
+    "correlation": 0.41157766977503896,
+    "abs_correlation": 0.41157766977503896,
+    "expression": "safe_div((Therapy Hours * log(Initial Health Score + 1)), (Average Sleep Hours + 1))"
+  },
+  {
+    "feature": "safe_div_therapy_hours_average_sleep_hours__initial_health_score_1",
+    "correlation": 0.39422233351335667,
+    "abs_correlation": 0.39422233351335667,
+    "expression": "safe_div((Therapy Hours - Average Sleep Hours), (Initial Health Score + 1))"
+  },
+  {
+    "feature": "therapy_hours",
+    "correlation": 0.37625531544239466,
+    "abs_correlation": 0.37625531544239466,
+    "expression": "Therapy Hours"
+  },
+  {
+    "feature": "log_1_therapy_hours_average_sleep_hours",
+    "correlation": 0.3487442835349144,
+    "abs_correlation": 0.3487442835349144,
+    "expression": "log(1 + Therapy Hours * Average Sleep Hours)"
+  },
+  {
+    "feature": "therapy_hours_average_sleep_hours_1",
+    "correlation": 0.31961238505830686,
+    "abs_correlation": 0.31961238505830686,
+    "expression": "Therapy Hours / (Average Sleep Hours + 1)"
+  },
+  {
+    "feature": "sqrt_initial_health_score_follow_up_sessions",
+    "correlation": 0.29081618278506255,
+    "abs_correlation": 0.29081618278506255,
+    "expression": "sqrt(Initial Health Score * Follow-Up Sessions)"
+  },
+  {
+    "feature": "exp_therapy_hours_average_sleep_hours_1",
+    "correlation": -0.33229521869123685,
+    "abs_correlation": 0.33229521869123685,
+    "expression": "exp(-Therapy Hours / (Average Sleep Hours + 1))"
+  },
+  {
+    "feature": "exp_abs_initial_health_score_average_sleep_hours_10",
+    "correlation": -0.7278348735326668,
+    "abs_correlation": 0.7278348735326668,
+    "expression": "exp(-abs(Initial Health Score - Average Sleep Hours) / 10)"
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "cv_rmse_mean": 2.3852503986078686,
+  "cv_rmse_folds": [
+    2.358527457937977,
+    2.3700308740548275,
+    2.3677364580932716,
+    2.4660234817477935,
+    2.3524814264197436,
+    2.384080634044746,
+    2.3382172277851088,
+    2.3342842488342255,
+    2.493053915791007,
+    2.388068261369988
+  ],
+  "best_params": {
+    "n_neighbors": 32,
+    "weights": "distance",
+    "p": 1,
+    "leaf_size": 28
+  },
+  "total_trials": 5,
+  "numeric_columns": [
+    "initial_health_score",
+    "abs_initial_health_score_therapy_hours",
+    "initial_health_score_log_average_sleep_hours_1",
+    "initial_health_score_sqrt_average_sleep_hours",
+    "exp_abs_initial_health_score_average_sleep_hours_10",
+    "initial_health_score_exp_average_sleep_hours_10",
+    "initial_health_score_therapy_hours",
+    "sqrt_initial_health_score_therapy_hours",
+    "sqrt_initial_health_score_average_sleep_hours",
+    "safe_div_initial_health_score_therapy_hours__average_sleep_hours_2",
+    "safe_div_initial_health_score_therapy_hours__average_sleep_hours_2_1",
+    "safe_div_initial_health_score_therapy_hours__average_sleep_hours_1",
+    "initial_health_score_therapy_hours_lifestyle_activities_1",
+    "initial_health_score_lifestyle_activities_1",
+    "safe_div_initial_health_score_average_sleep_hours_follow_up_sessions_1",
+    "initial_health_score_average_sleep_hours_lifestyle_activities_1",
+    "safe_div_therapy_hours_log_initial_health_score_1__average_sleep_hours_1",
+    "safe_div_therapy_hours_average_sleep_hours__initial_health_score_1",
+    "therapy_hours",
+    "log_1_therapy_hours_average_sleep_hours",
+    "exp_therapy_hours_average_sleep_hours_1",
+    "therapy_hours_average_sleep_hours_1",
+    "sqrt_initial_health_score_follow_up_sessions"
+  ],
+  "categorical_columns": []
+}

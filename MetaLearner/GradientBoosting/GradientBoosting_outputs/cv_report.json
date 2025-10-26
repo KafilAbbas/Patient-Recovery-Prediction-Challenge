@@ -1,0 +1,13 @@
+{
+  "rmse": 2.063570062733327,
+  "best_params": {
+    "n_estimators": 197,
+    "learning_rate": 0.0346078985363578,
+    "max_depth": 4,
+    "min_samples_split": 18,
+    "min_samples_leaf": 9,
+    "subsample": 0.7639984766380802
+  },
+  "total_trials": 30,
+  "base_models_count": 7
+}

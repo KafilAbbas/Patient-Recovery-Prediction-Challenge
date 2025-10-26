@@ -1,0 +1,26 @@
+{
+  "model": "Pure Linear Regression (OLS)",
+  "rmse": 2.0427781128273437,
+  "rmse_std": 0.06065781647348581,
+  "r2": 0.9886451504535451,
+  "r2_std": 0.000748872704843102,
+  "cv_folds": 10,
+  "n_features": 11,
+  "numeric_features": [
+    "Id",
+    "Therapy Hours",
+    "Initial Health Score",
+    "Average Sleep Hours",
+    "Follow-Up Sessions",
+    "initial_health_score",
+    "therapy_hours",
+    "follow_up_sessions",
+    "average_sleep_hours"
+  ],
+  "categorical_features": [
+    "Lifestyle Activities",
+    "lifestyle_activities"
+  ],
+  "intercept": 55.314770665356264,
+  "note": "No hyperparameters - pure OLS (Ordinary Least Squares)"
+}

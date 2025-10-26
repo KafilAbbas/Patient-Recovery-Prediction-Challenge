@@ -1,0 +1,36 @@
+{
+  "feature_count": 5,
+  "features": [
+    {
+      "id": 1,
+      "expression": "Initial Health Score",
+      "preprocessing": "standard",
+      "correlation": 0.914815
+    },
+    {
+      "id": 2,
+      "expression": "Therapy Hours",
+      "preprocessing": "minmax",
+      "correlation": 0.375012
+    },
+    {
+      "id": 3,
+      "expression": "Follow-Up Sessions",
+      "preprocessing": "standard",
+      "correlation": 0.066583
+    },
+    {
+      "id": 4,
+      "expression": "Average Sleep Hours",
+      "preprocessing": "standard",
+      "correlation": 0.045642
+    },
+    {
+      "id": 5,
+      "expression": "Lifestyle Activities",
+      "preprocessing": "none",
+      "correlation": 0.012666
+    }
+  ],
+  "sorted_by_correlation": true
+}
